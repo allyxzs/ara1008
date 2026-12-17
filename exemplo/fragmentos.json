@@ -1,0 +1,6 @@
+{
+  "fragments": [
+    {"name": "Serra Alta", "areaHa": 420, "soilMoisturePct": 18, "daysWithoutRain": 46, "tempC": 34, "windKmh": 22, "heatSpots": 3, "canopyPct": 71, "pestPct": 12, "deforestPressure": 55},
+    {"name": "Vale do Rio Claro", "areaHa": 260, "soilMoisturePct": 44, "daysWithoutRain": 12, "tempC": 29, "windKmh": 10, "heatSpots": 0, "canopyPct": 88, "pestPct": 6, "deforestPressure": 20}
+  ]
+}
